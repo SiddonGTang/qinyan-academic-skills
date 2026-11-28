@@ -224,3 +224,12 @@ When changing shared facts such as counts, supported tools, or CLI flags, update
 ## 📄 License
 
 The repository is distributed under the [MIT License](./LICENSE). Individual skills may declare additional or different terms in their `SKILL.md`; review those terms before redistribution or commercial use.
+
+
+## 🔌 Extension Notes
+Compatibility varies by runtime version.
+Check release notes before upgrade.
+## 🤝 Contributing
+Feature requests and compatibility fixes are welcomed.
+## 📄 License
+MIT

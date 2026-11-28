@@ -233,3 +233,16 @@ Check release notes before upgrade.
 Feature requests and compatibility fixes are welcomed.
 ## 📄 License
 MIT
+
+
+## Known Limitations
+
+We're transparent about what qinyan-academic-skills currently **does not** support:
+
+- ❌ No built-in multi-tenancy (coming Q2 2026)
+- ❌ Single-region deployment only (multi-region planned)
+- ❌ No official Windows support (WSL works)
+- ❌ GraphQL not yet implemented (REST is first-class)
+- ❌ iOS SDK is community-maintained
+
+None of these are architectural blockers — just prioritization.
